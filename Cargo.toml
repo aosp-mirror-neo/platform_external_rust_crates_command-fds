@@ -28,7 +28,7 @@ license = "Apache-2.0"
 repository = "https://github.com/google/command-fds/"
 
 [dependencies.nix]
-version = "0.27.0"
+version = "0.31.3"
 features = ["fs"]
 
 [dependencies.thiserror]
